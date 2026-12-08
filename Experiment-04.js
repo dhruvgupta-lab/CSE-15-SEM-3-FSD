@@ -28,7 +28,7 @@ const root = {
   })
 };
 
-// GraphQL endpoint
+// GraphQL endpoint...
 app.use('/graphql', graphqlHTTP({
   schema: schema,
   rootValue: root,
