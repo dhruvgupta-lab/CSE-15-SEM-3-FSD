@@ -32,7 +32,7 @@ app.put('/students/:id', (req, res) => {
   }
 });
 
-// DELETE - Delete a student
+// DELETE -Delete a student
 app.delete('/students/:id', (req, res) => {
   const id = parseInt(req.params.id);
   students = students.filter(s => s.id !== id);
