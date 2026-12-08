@@ -21,7 +21,7 @@ app.get('/about', (req, res) => {
     res.send(data);
   });
 });
-
+//changes
 app.get('/contact', (req, res) => {
   fs.readFile(path.join(__dirname, 'contact.html'), (err, data) => {
     if (err) {
