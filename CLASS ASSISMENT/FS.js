@@ -3,7 +3,7 @@ const fs = require("fs");
 //Create
 fs.writeFileSync("data.txt", "Hello students");
 
-//Read
+change
 console.log(fs.readFileSync("data.txt").toString());
 
 //Update
