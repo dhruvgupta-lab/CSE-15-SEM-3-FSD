@@ -1,7 +1,7 @@
 // console.log("hello  world" ) ;
 // const shyam = require("./xyz") ; // reuire is used to immpkrt the  function  
-// console.log("hello",shyam);
-
+// console.log("hello",shyam); 
+// change
 const os = require("os") ;
 console.log("Free Memory: ",os.freemem());
 console.log("Total Memory: ",os.totalmem());
